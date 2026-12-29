@@ -1,0 +1,2583 @@
+{
+ "origin": {
+  "lat": 32.6781,
+  "lng": -117.0992,
+  "label": "Center of National City"
+ },
+ "listings": [
+  {
+   "id": "titas-kitchenette-plaza",
+   "name": "Tita's Kitchenette",
+   "category": "Filipino",
+   "address": "2720 E Plaza Blvd E, National City, CA 91950",
+   "lat": 32.680016,
+   "lng": -117.078843,
+   "phone": "(619) 434-3879",
+   "website": "",
+   "instagram": "https://www.instagram.com/titaskitchenette/",
+   "hours": "Daily 5:30 AM–9 PM",
+   "price_level": 1,
+   "description": "Casual Filipino eatery serving classic Filipino dishes and halo-halo desserts.",
+   "description_es": "",
+   "photo": "/photos/titas-kitchenette-plaza.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/titas-kitchenette-/photos/",
+   "tags": [
+    "asian"
+   ],
+   "craving_ids": [
+    "filipino",
+    "breakfast",
+    "bakery-desserts"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "villa-manila-8th",
+   "name": "Villa Manila",
+   "category": "Filipino",
+   "address": "500 E 8th St, National City, CA 91950",
+   "lat": 32.677166,
+   "lng": -117.100925,
+   "phone": "(619) 477-8512",
+   "website": "https://www.villamanila.com/",
+   "instagram": "https://www.instagram.com/villamanila/",
+   "hours": "Mon Closed; Tue–Sat 11 AM–8 PM; Sun 11 AM–4 PM",
+   "price_level": 2,
+   "description": "Filipino restaurant whose popular dishes include crispy pata, fried chicken, and lechon kawali.",
+   "description_es": "",
+   "photo": "/photos/villa-manila-8th.jpg",
+   "photo_credit": "villamanila.com",
+   "photo_source": "https://www.villamanila.com/",
+   "tags": [
+    "asian"
+   ],
+   "craving_ids": [
+    "filipino"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "fiesta-pinoy-8th",
+   "name": "Fiesta Pinoy",
+   "category": "Filipino",
+   "address": "550 E 8th St #9, National City, CA 91950",
+   "lat": 32.677337,
+   "lng": -117.101233,
+   "phone": "(619) 434-6255",
+   "website": "http://fiestapinoy.net/",
+   "instagram": "https://www.instagram.com/fiestapinoy.ca/",
+   "hours": "Mon Closed; Tue–Sat 6 AM–6:30 PM; Sun 6 AM–3:30 PM",
+   "price_level": 1,
+   "description": "Low-key Filipino eatery serving classic Filipino fare and desserts.",
+   "description_es": "",
+   "photo": "/photos/fiesta-pinoy-8th.jpg",
+   "photo_credit": "fiestapinoy.net",
+   "photo_source": "http://fiestapinoy.net/",
+   "tags": [
+    "asian"
+   ],
+   "craving_ids": [
+    "filipino",
+    "breakfast"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "zarlitos-family-restaurant-8th",
+   "name": "Zarlitos Family Restaurant",
+   "category": "Filipino",
+   "address": "505 E 8th St, National City, CA 91950",
+   "lat": 32.677601,
+   "lng": -117.101601,
+   "phone": "(619) 399-5222",
+   "website": "",
+   "instagram": "https://www.instagram.com/zarlitos/",
+   "hours": "Mon–Tue Closed; Wed–Fri 8 AM–2 PM, 5–9 PM; Sat–Sun 8 AM–9 PM",
+   "price_level": 1,
+   "description": "Informal family restaurant serving classic Filipino dishes and Mexican specialties.",
+   "description_es": "",
+   "photo": "/photos/zarlitos-family-restaurant-8th.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/zarlitos-family-restaurant-/photos/",
+   "tags": [
+    "asian"
+   ],
+   "craving_ids": [
+    "filipino",
+    "breakfast"
+   ],
+   "vibe_tags": [
+    "family",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "porkys-lechon-barbecue-plaza",
+   "name": "Porky's Lechon Barbecue",
+   "category": "Filipino",
+   "address": "1430 E Plaza Blvd Suite E12, National City, CA 91950",
+   "lat": 32.676179,
+   "lng": -117.091425,
+   "phone": "(619) 931-0170",
+   "website": "https://www.porkyslechon.com/",
+   "instagram": "https://www.instagram.com/porkyslechon/",
+   "hours": "Mon Closed; Tue–Sun 10 AM–6 PM",
+   "price_level": 2,
+   "description": "Filipino grill serving lechon, lumpia, stuffed tilapia, and barbecue.",
+   "description_es": "",
+   "photo": "/photos/porkys-lechon-barbecue-plaza.jpg",
+   "photo_credit": "porkyslechon.com",
+   "photo_source": "https://www.porkyslechon.com/",
+   "tags": [
+    "asian",
+    "barbecue"
+   ],
+   "craving_ids": [
+    "filipino"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "maxs-restaurant-plaza",
+   "name": "Max's Restaurant",
+   "category": "Filipino",
+   "address": "2220 E Plaza Blvd Suite H, National City, CA 91950",
+   "lat": 32.677377,
+   "lng": -117.081751,
+   "phone": "(858) 299-2313",
+   "website": "https://www.maxsrestaurantna.com/national-city",
+   "instagram": "",
+   "hours": "Daily 11 AM–8 PM",
+   "price_level": 1,
+   "description": "Filipino restaurant known for fried chicken, crispy pata, kare-kare, and pancit.",
+   "description_es": "",
+   "photo": "/photos/maxs-restaurant-plaza.jpg",
+   "photo_credit": "maxsrestaurantna.com",
+   "photo_source": "https://www.maxsrestaurantna.com/national-city",
+   "tags": [
+    "asian"
+   ],
+   "craving_ids": [
+    "filipino"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "la-malcriada-birrieria-18th",
+   "name": "La Malcriada Birrieria",
+   "category": "Mexican",
+   "address": "1604 E 18th St, National City, CA 91950",
+   "lat": 32.671759,
+   "lng": -117.087058,
+   "phone": "(858) 599-8419",
+   "website": "",
+   "instagram": "https://www.instagram.com/lamalcriada_birrieria/",
+   "hours": "Mon–Sat 8 AM–7 PM; Sun 8 AM–5 PM",
+   "price_level": 1,
+   "description": "Mexican restaurant serving birria tacos with consomé, chicharrón tacos, and horchata.",
+   "description_es": "",
+   "photo": "/photos/la-malcriada-birrieria-18th.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/la-malcriada-birrieria-/photos/",
+   "tags": [
+    "mexican",
+    "birria"
+   ],
+   "craving_ids": [
+    "tacos",
+    "breakfast"
+   ],
+   "vibe_tags": [
+    "casual",
+    "date-night"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "guanatos-mexican-and-seafood-18th",
+   "name": "Guanatos Mexican and Seafood",
+   "category": "Mexican",
+   "address": "1526 E 18th St, National City, CA 91950",
+   "lat": 32.671498,
+   "lng": -117.087383,
+   "phone": "(619) 900-8985",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon–Thu 10 AM–8 PM; Fri 10 AM–9 PM; Sat 10 AM–8 PM; Sun 10 AM–7 PM",
+   "price_level": 2,
+   "description": "Mexican restaurant serving tortas, tacos, seafood, and carne asada fries.",
+   "description_es": "",
+   "photo": "/photos/guanatos-mexican-and-seafood-18th.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/guanatos-mexican-grill-/photos/",
+   "tags": [
+    "mexican",
+    "seafood"
+   ],
+   "craving_ids": [
+    "tacos",
+    "mariscos",
+    "burritos"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "carnitas-quiroga-highland",
+   "name": "Carnitas Quiroga",
+   "category": "Mexican",
+   "address": "2241 Highland Ave, National City, CA 91950",
+   "lat": 32.665709,
+   "lng": -117.093766,
+   "phone": "(619) 856-4106",
+   "website": "",
+   "instagram": "https://www.instagram.com/carnitasquirogamich/",
+   "hours": "Daily 7 AM–7 PM",
+   "price_level": 1,
+   "description": "Family-owned Mexican restaurant specializing in Michoacán-style carnitas and chicharrones.",
+   "description_es": "",
+   "photo": "/photos/carnitas-quiroga-highland.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/carnitas-quiroga-/photos/",
+   "tags": [
+    "mexican"
+   ],
+   "craving_ids": [
+    "tacos"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "robertos-taco-shop-highland",
+   "name": "Roberto's Taco Shop",
+   "category": "Mexican",
+   "address": "1406 Highland Ave, National City, CA 91950",
+   "lat": 32.672702,
+   "lng": -117.096968,
+   "phone": "(619) 336-0481",
+   "website": "",
+   "instagram": "",
+   "hours": "Daily Open 24 hours",
+   "price_level": 1,
+   "description": "Counter-serve chain restaurant serving Mexican plates and tacos.",
+   "description_es": "",
+   "photo": "/photos/robertos-taco-shop-highland.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/robertos-taco-shop-/photos/",
+   "tags": [
+    "mexican",
+    "late-night"
+   ],
+   "craving_ids": [
+    "tacos",
+    "burritos"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "tacos-el-g-highland",
+   "name": "Tacos El G",
+   "category": "Mexican",
+   "address": "1940 Highland Ave, National City, CA 91950",
+   "lat": 32.667902,
+   "lng": -117.095113,
+   "phone": "(619) 474-5033",
+   "website": "",
+   "instagram": "https://www.instagram.com/tacos_el_g_/",
+   "hours": "Mon–Thu 10 AM–12 AM; Fri–Sat 10 AM–3 AM; Sun 10 AM–12 AM",
+   "price_level": 1,
+   "description": "No-frills taqueria specializing in spit-roasted pork adobada.",
+   "description_es": "",
+   "photo": "/photos/tacos-el-g-highland.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/tacos-el-gordo-/photos/",
+   "tags": [
+    "mexican",
+    "late-night"
+   ],
+   "craving_ids": [
+    "tacos"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "la-original-casa-del-taco-sweetwater",
+   "name": "La Original Casa Del Taco",
+   "category": "Mexican",
+   "address": "1635 Sweetwater Rd Ste A-B, National City, CA 91950",
+   "lat": 32.66209,
+   "lng": -117.082445,
+   "phone": "(619) 336-1730",
+   "website": "http://orderlaoriginalcasadeltaco.mobile-webview2.com/",
+   "instagram": "https://www.instagram.com/laoriginalcdt/",
+   "hours": "Mon–Sat 10 AM–8 PM; Sun 9 AM–7 PM",
+   "price_level": 1,
+   "description": "Mexican restaurant serving tacos, burritos, quesadillas, and breakfast.",
+   "description_es": "",
+   "photo": "/photos/la-original-casa-del-taco-sweetwater.jpg",
+   "photo_credit": "orderlaoriginalcasadeltaco.mobile-webview2.com",
+   "photo_source": "http://orderlaoriginalcasadeltaco.mobile-webview2.com/",
+   "tags": [
+    "mexican"
+   ],
+   "craving_ids": [
+    "tacos",
+    "burritos",
+    "breakfast"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "taqueria-los-chuchys-highland",
+   "name": "Taqueria Los Chuchys",
+   "category": "Mexican",
+   "address": "2401 Highland Ave #104, National City, CA 91950",
+   "lat": 32.664096,
+   "lng": -117.092842,
+   "phone": "(619) 552-8074",
+   "website": "https://www.taquizasloschuchys.com/",
+   "instagram": "https://www.instagram.com/taquerialoschuchys/",
+   "hours": "Mon–Thu 10 AM–10 PM; Fri–Sat 10 AM–11 PM; Sun 10 AM–10 PM",
+   "price_level": 1,
+   "description": "Taqueria serving Tijuana-style charcoal-grilled tacos.",
+   "description_es": "",
+   "photo": "/photos/taqueria-los-chuchys-highland.jpg",
+   "photo_credit": "taquizasloschuchys.com",
+   "photo_source": "https://www.taquizasloschuchys.com/",
+   "tags": [
+    "mexican"
+   ],
+   "craving_ids": [
+    "tacos"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "pepitas-cafe-highland",
+   "name": "Pepita's Cafe",
+   "category": "Mexican",
+   "address": "524 Highland Ave, National City, CA 91950",
+   "lat": 32.680433,
+   "lng": -117.099721,
+   "phone": "(619) 735-4826",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon Closed; Tue–Sun 8 AM–3 PM",
+   "price_level": 1,
+   "description": "Family-owned Mexican cafe serving breakfast and lunch.",
+   "description_es": "",
+   "photo": "/photos/pepitas-cafe-highland.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/pepitas-cafe-/photos/",
+   "tags": [
+    "mexican"
+   ],
+   "craving_ids": [
+    "breakfast",
+    "coffee-boba",
+    "tacos"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "la-casa-de-oro-mexican-restaurant-sweetwater",
+   "name": "La Casa De Oro Mexican Restaurant",
+   "category": "Mexican",
+   "address": "1510 Sweetwater Rd A, National City, CA 91950",
+   "lat": 32.660245,
+   "lng": -117.083577,
+   "phone": "(619) 474-6332",
+   "website": "http://lacasadeorofam.com/",
+   "instagram": "https://www.instagram.com/lacasadeororestaurant/",
+   "hours": "Mon–Tue 7:30 AM–8 PM; Wed–Sat 7:30 AM–8:30 PM; Sun 7:30 AM–8 PM",
+   "price_level": 2,
+   "description": "Family-owned Mexican restaurant serving homemade tortillas, chilaquiles, menudo, and pozole.",
+   "description_es": "",
+   "photo": "/photos/la-casa-de-oro-mexican-restaurant-sweetwater.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/casa-de-oro-restaurant-/photos/",
+   "tags": [
+    "mexican"
+   ],
+   "craving_ids": [
+    "breakfast"
+   ],
+   "vibe_tags": [
+    "family",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "el-ranchero-food-truck-18th",
+   "name": "El Ranchero Food Truck",
+   "category": "Mexican",
+   "address": "902 E 18th St, National City, CA 91950",
+   "lat": 32.66964,
+   "lng": -117.094048,
+   "phone": "(619) 761-0808",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon–Tue Closed; Wed–Thu 5:30–10:30 PM; Fri–Sat 5:30–11:30 PM; Sun 5:30–10:30 PM",
+   "price_level": 1,
+   "description": "Mexican food truck serving tortas, burritos, tacos, and tamales.",
+   "description_es": "",
+   "photo": "/photos/el-ranchero-food-truck-18th.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/el-ranchero-food-truck-/photos/",
+   "tags": [
+    "mexican",
+    "food-truck"
+   ],
+   "craving_ids": [
+    "tacos",
+    "burritos"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "los-sushi-lovers-highland",
+   "name": "Los Sushi Lovers",
+   "category": "Japanese",
+   "address": "431 N Highland Ave, National City, CA 91950",
+   "lat": 32.688509,
+   "lng": -117.102378,
+   "phone": "(619) 415-7501",
+   "website": "",
+   "instagram": "https://www.instagram.com/los_sushilovers/",
+   "hours": "Mon Closed; Tue–Sat 12–9 PM; Sun 12–8 PM",
+   "price_level": 1,
+   "description": "Food truck serving Mexican-fusion sushi.",
+   "description_es": "",
+   "photo": "/photos/los-sushi-lovers-highland.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/los-sushi-lovers-/photos/",
+   "tags": [
+    "asian",
+    "food-truck"
+   ],
+   "craving_ids": [
+    "sushi"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "tacoman-highland",
+   "name": "TacoMan",
+   "category": "Mexican",
+   "address": "2708 Highland Ave, National City, CA 91950",
+   "lat": 32.662466,
+   "lng": -117.092681,
+   "phone": "(619) 586-8848",
+   "website": "http://tacoman.mobile-webview.com/",
+   "instagram": "",
+   "hours": "Mon–Fri 11 AM–5 PM; Sat–Sun Closed",
+   "price_level": 1,
+   "description": "Mexican food truck serving tacos, burritos, and quesadillas.",
+   "description_es": "",
+   "photo": "/photos/tacoman-highland.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/tacoman-/photos/",
+   "tags": [
+    "mexican",
+    "food-truck"
+   ],
+   "craving_ids": [
+    "tacos",
+    "burritos"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "antoyitos-borincanos-highland",
+   "name": "AntoYitos Borincanos",
+   "category": "Puerto Rican",
+   "address": "303 Highland Ave, National City, CA 91950",
+   "lat": 32.682404,
+   "lng": -117.10031,
+   "phone": "(619) 630-8594",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon Closed; Tue 4–8 PM; Wed Closed; Thu 5–8 PM; Fri Closed; Sat 12–8 PM; Sun 3–8 PM",
+   "price_level": 2,
+   "description": "Puerto Rican food truck serving dishes such as mofongo, alcapurrias, and arroz con gandules.",
+   "description_es": "",
+   "photo": "/photos/antoyitos-borincanos-highland.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/antoyitos-borincanos-/photos/",
+   "tags": [
+    "puerto-rican",
+    "food-truck"
+   ],
+   "craving_ids": [
+    "bakery-desserts"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "mariscos-la-capital-national-city",
+   "name": "Mariscos La Capital",
+   "category": "Seafood",
+   "address": "801 National City Blvd Suite 105, National City, CA 91950",
+   "lat": 32.675495,
+   "lng": -117.106528,
+   "phone": "(619) 613-9077",
+   "website": "",
+   "instagram": "https://www.instagram.com/mariscos_lacapital/",
+   "hours": "Mon–Thu 12–7 PM; Fri–Sun 12–8 PM",
+   "price_level": 2,
+   "description": "Sinaloa-style Mexican seafood restaurant serving shrimp tacos, tostadas, ceviche, and oysters.",
+   "description_es": "",
+   "photo": "/photos/mariscos-la-capital-national-city.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/san-diego/mariscos-la-capital-/photos/",
+   "tags": [
+    "seafood",
+    "mexican"
+   ],
+   "craving_ids": [
+    "mariscos",
+    "tacos"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "mariscos-el-tiburon-highland",
+   "name": "Mariscos El Tiburon",
+   "category": "Seafood",
+   "address": "543 Highland Ave, National City, CA 91950",
+   "lat": 32.68037,
+   "lng": -117.099491,
+   "phone": "(619) 434-6910",
+   "website": "",
+   "instagram": "https://www.instagram.com/mariscoseltiburonsd/",
+   "hours": "Mon–Tue 11 AM–9 PM; Wed Closed; Thu 11 AM–9 PM; Fri–Sat 11 AM–11 PM; Sun 11 AM–10 PM",
+   "price_level": 2,
+   "description": "Mexican seafood restaurant on Highland Avenue.",
+   "description_es": "",
+   "photo": "/photos/mariscos-el-tiburon-highland.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/mariscos-el-tiburon-/photos/",
+   "tags": [
+    "seafood",
+    "mexican"
+   ],
+   "craving_ids": [
+    "mariscos"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "mr-pulpo-sea-food-8th",
+   "name": "Mr. Pulpo Sea Food",
+   "category": "Seafood",
+   "address": "831 E 8th St, National City, CA 91950",
+   "lat": 32.678576,
+   "lng": -117.098274,
+   "phone": "(619) 856-5894",
+   "website": "",
+   "instagram": "https://www.instagram.com/mr.pulposeafood/",
+   "hours": "Mon Closed; Tue–Thu 10 AM–7 PM; Fri–Sat 10 AM–8 PM; Sun 10 AM–7 PM",
+   "price_level": 1,
+   "description": "Seafood restaurant on East 8th Street serving ceviche and tostadas.",
+   "description_es": "",
+   "photo": "/photos/mr-pulpo-sea-food-8th.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/mr-pulpo-sea-food-/photos/",
+   "tags": [
+    "seafood",
+    "mexican"
+   ],
+   "craving_ids": [
+    "mariscos",
+    "tacos"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "the-ace-crab-plaza",
+   "name": "The Ace Crab",
+   "category": "Seafood",
+   "address": "3403 E Plaza Blvd Suite #E, National City, CA 91950",
+   "lat": 32.684636,
+   "lng": -117.071346,
+   "phone": "(619) 292-2659",
+   "website": "https://www.theacecrab.com/",
+   "instagram": "https://www.instagram.com/theacecrabsandiego/",
+   "hours": "Mon–Thu 11 AM–8 PM; Fri–Sat 11 AM–8:30 PM; Sun 11 AM–8 PM",
+   "price_level": 2,
+   "description": "Louisiana-style seafood restaurant serving snow crab legs, seafood boils, and gumbo.",
+   "description_es": "",
+   "photo": "/photos/the-ace-crab-plaza.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/the-ace-crab-/photos/",
+   "tags": [
+    "seafood",
+    "cajun"
+   ],
+   "craving_ids": [
+    "mariscos"
+   ],
+   "vibe_tags": [
+    "casual",
+    "date-night"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "phonomenal-k",
+   "name": "PHOnomenal",
+   "category": "Cambodian",
+   "address": "811 K Ave, National City, CA 91950",
+   "lat": 32.678869,
+   "lng": -117.095412,
+   "phone": "(619) 856-4216",
+   "website": "",
+   "instagram": "https://www.instagram.com/phonomenal_sd/",
+   "hours": "Mon–Wed Closed; Thu–Sun 10 AM–3 PM",
+   "price_level": 2,
+   "description": "Cambodian restaurant known for pho with slow-cooked beef spare ribs.",
+   "description_es": "",
+   "photo": "/photos/phonomenal-k.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/phonomenal-/photos/",
+   "tags": [
+    "asian",
+    "cambodian",
+    "noodles"
+   ],
+   "craving_ids": [
+    "pho"
+   ],
+   "vibe_tags": [
+    "casual",
+    "date-night"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "pho-7-cow-highland",
+   "name": "Pho 7 Cow",
+   "category": "Vietnamese",
+   "address": "1025 Highland Ave, National City, CA 91950",
+   "lat": 32.676115,
+   "lng": -117.097834,
+   "phone": "(619) 512-1549",
+   "website": "https://www.pho7cow.com/",
+   "instagram": "",
+   "hours": "Daily 10 AM–9 PM",
+   "price_level": 1,
+   "description": "Vietnamese restaurant serving noodle soups, spring rolls, and rice dishes.",
+   "description_es": "",
+   "photo": "/photos/pho-7-cow-highland.jpg",
+   "photo_credit": "pho7cow.com",
+   "photo_source": "https://www.pho7cow.com/",
+   "tags": [
+    "asian",
+    "vietnamese",
+    "noodles"
+   ],
+   "craving_ids": [
+    "pho"
+   ],
+   "vibe_tags": [
+    "family",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "pho-kha-hoover",
+   "name": "Pho Kha",
+   "category": "Vietnamese",
+   "address": "2424 Hoover Ave Suite K, National City, CA 91950",
+   "lat": 32.660902,
+   "lng": -117.104594,
+   "phone": "(619) 477-6896",
+   "website": "http://phokha.com/",
+   "instagram": "",
+   "hours": "Daily 9 AM–9 PM",
+   "price_level": 1,
+   "description": "Vietnamese restaurant on Hoover Avenue specializing in pho.",
+   "description_es": "",
+   "photo": "/photos/pho-kha-hoover.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/pho-bo-restaurant-/photos/",
+   "tags": [
+    "asian",
+    "vietnamese",
+    "noodles"
+   ],
+   "craving_ids": [
+    "pho"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "saki-sushi-grill-hoover",
+   "name": "Saki Sushi & Grill",
+   "category": "Japanese",
+   "address": "2424 Hoover Ave Suite F, National City, CA 91950",
+   "lat": 32.660862,
+   "lng": -117.104611,
+   "phone": "(619) 477-4845",
+   "website": "https://www.sakisushiandgrill.com/",
+   "instagram": "https://www.instagram.com/sakisushisd/",
+   "hours": "Mon–Fri 11 AM–9 PM; Sat 12–9 PM; Sun 12–8 PM",
+   "price_level": 2,
+   "description": "Casual Japanese restaurant serving sushi, hand rolls, sashimi, teriyaki, and other dishes.",
+   "description_es": "",
+   "photo": "/photos/saki-sushi-grill-hoover.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/saki-sushi-and-grill-/photos/",
+   "tags": [
+    "asian",
+    "japanese"
+   ],
+   "craving_ids": [
+    "sushi"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "wavy-burgers-8th",
+   "name": "Wavy Burgers",
+   "category": "Burgers",
+   "address": "127 E 8th St, National City, CA 91950",
+   "lat": 32.676522,
+   "lng": -117.105355,
+   "phone": "",
+   "website": "",
+   "instagram": "https://www.instagram.com/wavyburgers/",
+   "hours": "Mon–Tue 7 AM–5 PM; Wed–Sun 7 AM–8 PM",
+   "price_level": 1,
+   "description": "Casual eatery on East 8th Street serving burgers and house-made pastries.",
+   "description_es": "",
+   "photo": "/photos/wavy-burgers-8th.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/wavy-burgers-/photos/",
+   "tags": [
+    "american"
+   ],
+   "craving_ids": [
+    "burgers",
+    "bakery-desserts"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "slappys-burgers-and-brews-plaza",
+   "name": "Slappy's Burgers and Brews",
+   "category": "Burgers",
+   "address": "1105 E Plaza Blvd D, National City, CA 91950",
+   "lat": 32.677572,
+   "lng": -117.095354,
+   "phone": "(619) 773-6660",
+   "website": "",
+   "instagram": "https://www.instagram.com/slappysburgers/",
+   "hours": "Mon–Sat 11 AM–10 PM; Sun 10 AM–10 PM",
+   "price_level": 2,
+   "description": "Burger restaurant serving cheeseburgers, fries, loaded tater tots, and flatbread pizza.",
+   "description_es": "",
+   "photo": "/photos/slappys-burgers-and-brews-plaza.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/slappys-burgers-and-brews-/photos/",
+   "tags": [
+    "american"
+   ],
+   "craving_ids": [
+    "burgers"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "eat-crispy-burger-mile-of-cars",
+   "name": "Eat Crispy Burger",
+   "category": "Burgers",
+   "address": "327 Mile of Cars Way, National City, CA 91950",
+   "lat": 32.661353,
+   "lng": -117.104176,
+   "phone": "(619) 981-7878",
+   "website": "http://www.crispyburger.com/",
+   "instagram": "https://www.instagram.com/eatcrispyburger/",
+   "hours": "Mon–Thu 9 AM–9 PM; Fri 9 AM–10 PM; Sat 10 AM–10 PM; Sun 10 AM–9 PM",
+   "price_level": 1,
+   "description": "Burger restaurant on Mile of Cars Way offering dine-in and drive-through service.",
+   "description_es": "",
+   "photo": "/photos/eat-crispy-burger-mile-of-cars.jpg",
+   "photo_credit": "crispyburger.com",
+   "photo_source": "http://www.crispyburger.com/",
+   "tags": [
+    "american"
+   ],
+   "craving_ids": [
+    "burgers"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "napoleones-pizza-house-national-city",
+   "name": "Napoleone's Pizza House",
+   "category": "Pizza",
+   "address": "619 National City Blvd, National City, CA 91950",
+   "lat": 32.677204,
+   "lng": -117.107071,
+   "phone": "(619) 474-2888",
+   "website": "http://napoleonespizzahouse.com/",
+   "instagram": "https://www.instagram.com/napoleonespizza/",
+   "hours": "Mon–Thu 11 AM–9 PM; Fri–Sat 11 AM–10 PM; Sun 11 AM–8 PM",
+   "price_level": 1,
+   "description": "Long-standing pizzeria serving traditional pizza and pasta.",
+   "description_es": "",
+   "photo": "/photos/napoleones-pizza-house-national-city.jpg",
+   "photo_credit": "napoleonespizzahouse.com",
+   "photo_source": "http://napoleonespizzahouse.com/",
+   "tags": [
+    "italian"
+   ],
+   "craving_ids": [
+    "pizza"
+   ],
+   "vibe_tags": [
+    "family",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "zappy-pizza-8th",
+   "name": "Zappy Pizza",
+   "category": "Pizza",
+   "address": "1712 E 8th St, National City, CA 91950",
+   "lat": 32.680698,
+   "lng": -117.08939,
+   "phone": "(619) 477-9433",
+   "website": "",
+   "instagram": "",
+   "hours": "Daily 11 AM–8 PM",
+   "price_level": 1,
+   "description": "Traditional Italian pizzeria serving pizza and wings.",
+   "description_es": "",
+   "photo": "/photos/zappy-pizza-8th.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/zappy-pizza-/photos/",
+   "tags": [
+    "italian"
+   ],
+   "craving_ids": [
+    "pizza",
+    "wings"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "mikes-giant-new-york-pizza-sweetwater",
+   "name": "Mike's Giant New York Pizza",
+   "category": "Pizza",
+   "address": "1635 Sweetwater Rd, National City, CA 91950",
+   "lat": 32.661395,
+   "lng": -117.082835,
+   "phone": "(619) 474-7711",
+   "website": "http://www.mikesgiantnewyorkpizza.com/",
+   "instagram": "https://www.instagram.com/mikesnygiantpizza91950/",
+   "hours": "Mon–Thu 11 AM–8:30 PM; Fri–Sat 11 AM–9:30 PM; Sun 11 AM–8:30 PM",
+   "price_level": 1,
+   "description": "New York-style pizza shop on Sweetwater Road.",
+   "description_es": "",
+   "photo": "/photos/mikes-giant-new-york-pizza-sweetwater.jpg",
+   "photo_credit": "mikesgiantnewyorkpizza.com",
+   "photo_source": "http://www.mikesgiantnewyorkpizza.com/",
+   "tags": [
+    "italian"
+   ],
+   "craving_ids": [
+    "pizza"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "red-ribbon-bakeshop-plaza",
+   "name": "Red Ribbon Bakeshop",
+   "category": "Bakery",
+   "address": "2220 E Plaza Blvd Ste G, National City, CA 91950",
+   "lat": 32.677377,
+   "lng": -117.081751,
+   "phone": "(619) 470-1947",
+   "website": "https://locations.redribbonbakeshop.com/ca/national-city/2220-e-plaza-blvd",
+   "instagram": "https://www.instagram.com/redribbonusa/",
+   "hours": "Mon–Fri 9 AM–7 PM; Sat–Sun 8 AM–8 PM",
+   "price_level": 1,
+   "description": "Filipino bakery specializing in cakes such as Sans Rival and ube cake, along with pastries.",
+   "description_es": "",
+   "photo": "/photos/red-ribbon-bakeshop-plaza.jpg",
+   "photo_credit": "locations.redribbonbakeshop.com",
+   "photo_source": "https://locations.redribbonbakeshop.com/ca/national-city/2220-e-plaza-blvd",
+   "tags": [
+    "bakery",
+    "asian"
+   ],
+   "craving_ids": [
+    "bakery-desserts",
+    "filipino"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "goldilocks-plaza",
+   "name": "Goldilocks",
+   "category": "Bakery",
+   "address": "1420 E Plaza Blvd d7, National City, CA 91950",
+   "lat": 32.675055,
+   "lng": -117.091239,
+   "phone": "(619) 477-7071",
+   "website": "https://goldilocks-nationalcity.com/",
+   "instagram": "",
+   "hours": "Daily 8:30 AM–8 PM",
+   "price_level": 2,
+   "description": "Filipino bakeshop offering bread, cakes, other baked goods, and classic Filipino dishes.",
+   "description_es": "",
+   "photo": "/photos/goldilocks-plaza.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/goldilocks-national-city-/photos/",
+   "tags": [
+    "bakery",
+    "asian"
+   ],
+   "craving_ids": [
+    "bakery-desserts",
+    "filipino"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "d-wings-ribs-euclid",
+   "name": "D Wings & Ribs",
+   "category": "Chicken",
+   "address": "36 N Euclid Ave F, National City, CA 91950",
+   "lat": 32.690063,
+   "lng": -117.085192,
+   "phone": "(619) 546-6789",
+   "website": "",
+   "instagram": "",
+   "hours": "Daily 11 AM–9 PM",
+   "price_level": 1,
+   "description": "Restaurant specializing in dry-rubbed chicken wings and ribs, also serving burgers and fries.",
+   "description_es": "",
+   "photo": "/photos/d-wings-ribs-euclid.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/d-wings-and-ribs-/photos/",
+   "tags": [
+    "chicken",
+    "barbecue",
+    "american"
+   ],
+   "craving_ids": [
+    "wings",
+    "burgers"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "trinings-bakery-cafe-8th",
+   "name": "Trining's Bakery & Cafe",
+   "category": "Bakery",
+   "address": "450 E 8th St A, National City, CA 91950",
+   "lat": 32.677117,
+   "lng": -117.101999,
+   "phone": "(619) 477-8506",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon Closed; Tue–Sat 7 AM–5 PM; Sun 7 AM–4 PM",
+   "price_level": 1,
+   "description": "Bakery and cafe on East 8th Street known to reviewers for pan de sal.",
+   "description_es": "",
+   "photo": "/photos/trinings-bakery-cafe-8th.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/gemmae-bakeshop-and-cafe-/photos/",
+   "tags": [
+    "bakery",
+    "asian"
+   ],
+   "craving_ids": [
+    "bakery-desserts",
+    "filipino"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "la-espiga-de-oro-mexican-bakery-highland",
+   "name": "La Espiga de Oro Mexican Bakery",
+   "category": "Bakery",
+   "address": "320 Highland Ave, National City, CA 91950",
+   "lat": 32.682185,
+   "lng": -117.100401,
+   "phone": "(619) 477-7879",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon–Sat 7 AM–4 PM; Sun Closed",
+   "price_level": 1,
+   "description": "Mexican bakery on Highland Avenue offering traditional Mexican pastries.",
+   "description_es": "",
+   "photo": "/photos/la-espiga-de-oro-mexican-bakery-highland.jpg",
+   "photo_credit": "local.yahoo.com",
+   "photo_source": "https://local.yahoo.com/info-98618824-la-espiga-de-oro-national-city/",
+   "tags": [
+    "bakery",
+    "panaderia",
+    "mexican"
+   ],
+   "craving_ids": [
+    "bakery-desserts"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "panaderia-el-trigal-highland",
+   "name": "Panadería El Trigal",
+   "category": "Bakery",
+   "address": "319 N Highland Ave, National City, CA 91950",
+   "lat": 32.688207,
+   "lng": -117.102069,
+   "phone": "(619) 674-5112",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon–Sat 7 AM–8 PM; Sun 8 AM–6 PM",
+   "price_level": 1,
+   "description": "Bakery on North Highland Avenue specializing in traditional Mexican pastries.",
+   "description_es": "",
+   "photo": "/photos/panaderia-el-trigal-highland.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/panaderia-el-trigal-/photos/",
+   "tags": [
+    "bakery",
+    "panaderia",
+    "mexican"
+   ],
+   "craving_ids": [
+    "bakery-desserts"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "valerios-bakeshop-plaza",
+   "name": "Valerio's Bakeshop",
+   "category": "Bakery",
+   "address": "2720 E Plaza Blvd Ste H, National City, CA 91950",
+   "lat": 32.680016,
+   "lng": -117.078843,
+   "phone": "(619) 470-3742",
+   "website": "https://valeriosusa.com/",
+   "instagram": "",
+   "hours": "Daily 5 AM–7 PM",
+   "price_level": 1,
+   "description": "Family-owned Filipino bakery known for pan de sal, ensaymada, hopia, and bibingka.",
+   "description_es": "",
+   "photo": "/photos/valerios-bakeshop-plaza.jpg",
+   "photo_credit": "valeriosusa.com",
+   "photo_source": "https://valeriosusa.com/",
+   "tags": [
+    "bakery",
+    "asian"
+   ],
+   "craving_ids": [
+    "bakery-desserts",
+    "filipino"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "85c-bakery-cafe-plaza",
+   "name": "85°C Bakery Cafe",
+   "category": "Bakery",
+   "address": "1302 E Plaza Blvd Ste 103, National City, CA 91950",
+   "lat": 32.676571,
+   "lng": -117.092477,
+   "phone": "(619) 292-3085",
+   "website": "http://www.85cbakerycafe.com/",
+   "instagram": "https://www.instagram.com/85cbakerycafe/",
+   "hours": "Daily 7 AM–9 PM",
+   "price_level": 2,
+   "description": "Taiwanese bakery and cafe chain offering coffee, tea, desserts, and breads.",
+   "description_es": "",
+   "photo": "/photos/85c-bakery-cafe-plaza.jpg",
+   "photo_credit": "85cbakerycafe.com",
+   "photo_source": "http://www.85cbakerycafe.com/",
+   "tags": [
+    "bakery",
+    "asian"
+   ],
+   "craving_ids": [
+    "bakery-desserts",
+    "coffee-boba"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "niederfranks-ice-cream-a",
+   "name": "Niederfrank's Ice Cream",
+   "category": "Dessert",
+   "address": "726 A Ave, National City, CA 91950",
+   "lat": 32.676486,
+   "lng": -117.106307,
+   "phone": "(619) 477-0828",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon–Thu, Sun 11:30 AM–6:30 PM; Fri–Sat 11:30 AM–8 PM",
+   "price_level": 1,
+   "description": "Old-fashioned ice cream parlor that makes its ice cream daily.",
+   "description_es": "",
+   "photo": "/photos/niederfranks-ice-cream-a.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/niederfranks-ice-cream-/photos/",
+   "tags": [
+    "ice-cream",
+    "dessert"
+   ],
+   "craving_ids": [
+    "bakery-desserts"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "friends-of-friends-8th",
+   "name": "Friends of Friends",
+   "category": "Coffee",
+   "address": "127 E 8th St, National City, CA 91950",
+   "lat": 32.676522,
+   "lng": -117.105355,
+   "phone": "(619) 796-6210",
+   "website": "http://friendsoffriendssd.com/",
+   "instagram": "https://www.instagram.com/friendsoffriends.sd/",
+   "hours": "Mon–Thu 7 AM–5 PM; Fri–Sun 7 AM–8 PM",
+   "price_level": 1,
+   "description": "Coffee shop on East 8th Street serving coffee, beer, wine, and burgers.",
+   "description_es": "",
+   "photo": "/photos/friends-of-friends-8th.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/friends-of-friends-/photos/",
+   "tags": [
+    "cafe"
+   ],
+   "craving_ids": [
+    "coffee-boba",
+    "burgers"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual",
+    "date-night"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "three-boys-coffee-plaza-bonita",
+   "name": "Three Boys Coffee",
+   "category": "Coffee",
+   "address": "3030 Plaza Bonita Rd, National City, CA 91950",
+   "lat": 32.655785,
+   "lng": -117.065969,
+   "phone": "",
+   "website": "http://threeboyscoffee.com/",
+   "instagram": "https://www.instagram.com/threeboyscoffee_/",
+   "hours": "Mon–Thu 10 AM–7:45 PM; Fri–Sat 10 AM–8:45 PM; Sun 11 AM–6:45 PM",
+   "price_level": 1,
+   "description": "Coffee shop at Westfield Plaza Bonita.",
+   "description_es": "",
+   "photo": "/photos/three-boys-coffee-plaza-bonita.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/three-boys-coffee-/photos/",
+   "tags": [
+    "cafe",
+    "plaza-bonita"
+   ],
+   "craving_ids": [
+    "coffee-boba"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "home-coffee-sweetwater",
+   "name": "Home Coffee",
+   "category": "Coffee",
+   "address": "1914 Sweetwater Rd, National City, CA 91950",
+   "lat": 32.659812,
+   "lng": -117.07857,
+   "phone": "(619) 512-2044",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon–Fri 7 AM–8:30 PM; Sat 7 AM–7 PM; Sun 7 AM–3 PM",
+   "price_level": 1,
+   "description": "Coffee shop on Sweetwater Road serving craft coffee and pastries.",
+   "description_es": "",
+   "photo": "/photos/home-coffee-sweetwater.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/home-coffee-/photos/",
+   "tags": [
+    "cafe"
+   ],
+   "craving_ids": [
+    "coffee-boba",
+    "bakery-desserts"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "aunt-emmas-pancakes-national-city",
+   "name": "Aunt Emma's Pancakes",
+   "category": "Breakfast",
+   "address": "214 National City Blvd, National City, CA 91950",
+   "lat": 32.680689,
+   "lng": -117.109193,
+   "phone": "(619) 477-6900",
+   "website": "http://www.auntemmaspancakes.com/",
+   "instagram": "https://www.instagram.com/auntemmaspancakes/",
+   "hours": "Daily 7 AM–2 PM",
+   "price_level": 1,
+   "description": "Brunch restaurant serving American and Mexican breakfast favorites and sandwiches.",
+   "description_es": "",
+   "photo": "/photos/aunt-emmas-pancakes-national-city.jpg",
+   "photo_credit": "auntemmaspancakes.com",
+   "photo_source": "http://www.auntemmaspancakes.com/",
+   "tags": [
+    "brunch",
+    "american"
+   ],
+   "craving_ids": [
+    "breakfast"
+   ],
+   "vibe_tags": [
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "hanamichi-japanese-restaurant-sweetwater",
+   "name": "Hanamichi Japanese Restaurant",
+   "category": "Japanese",
+   "address": "1528 Sweetwater Rd #C, National City, CA 91950",
+   "lat": 32.660828,
+   "lng": -117.083282,
+   "phone": "(619) 477-5173",
+   "website": "",
+   "instagram": "",
+   "hours": "Mon–Thu 11 AM–3 PM, 5–9:30 PM; Fri–Sat 11 AM–9:30 PM; Sun 11 AM–9 PM",
+   "price_level": 2,
+   "description": "Casual Japanese restaurant serving sushi rolls, noodles, party platters, beer, and sake.",
+   "description_es": "",
+   "photo": "/photos/hanamichi-japanese-restaurant-sweetwater.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/hanaoka-japanese-restaurant-/photos/",
+   "tags": [
+    "asian",
+    "japanese"
+   ],
+   "craving_ids": [
+    "sushi"
+   ],
+   "vibe_tags": [
+    "family",
+    "casual",
+    "date-night"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "los-burritos-palm",
+   "name": "Los Burritos",
+   "category": "Mexican",
+   "address": "835 Palm Ave, National City, CA 91950",
+   "lat": 32.680072,
+   "lng": -117.090337,
+   "phone": "(619) 474-0121",
+   "website": "https://losburritosmexicangrill.getbento.com/",
+   "instagram": "https://www.instagram.com/los_burritos_sd/",
+   "hours": "Mon–Thu 8 AM–10 PM; Fri–Sun 8 AM–11 PM",
+   "price_level": 1,
+   "description": "Woman-operated Mexican taco shop serving burritos and other traditional Mexican dishes.",
+   "description_es": "",
+   "photo": "/photos/los-burritos-palm.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/los-burritos-2/photos/",
+   "tags": [
+    "mexican"
+   ],
+   "craving_ids": [
+    "burritos",
+    "tacos"
+   ],
+   "vibe_tags": [
+    "quick-bite",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "royal-mandarin-plaza",
+   "name": "Royal Mandarin",
+   "category": "Chinese",
+   "address": "1132 E Plaza Blvd #205, National City, CA 91950",
+   "lat": 32.67613,
+   "lng": -117.095224,
+   "phone": "(619) 477-4151",
+   "website": "http://royalmandarinrestaurant.com/",
+   "instagram": "",
+   "hours": "Daily 9 AM–9 PM",
+   "price_level": 1,
+   "description": "Chinese restaurant serving traditional Chinese entrees and salt-and-pepper wings.",
+   "description_es": "",
+   "photo": "/photos/royal-mandarin-plaza.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/royal-mandarin-/photos/",
+   "tags": [
+    "asian",
+    "chinese"
+   ],
+   "craving_ids": [
+    "wings"
+   ],
+   "vibe_tags": [
+    "family",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  },
+  {
+   "id": "bonchon-plaza",
+   "name": "Bonchon",
+   "category": "Korean",
+   "address": "1420 E Plaza Blvd Suite D-04, National City, CA 91950",
+   "lat": 32.676755,
+   "lng": -117.091591,
+   "phone": "(619) 245-2618",
+   "website": "https://www.bonchon.com/locations/ll/us/ca/national-city/1420-e-plaza-blvd",
+   "instagram": "https://www.instagram.com/bonchonchicken/",
+   "hours": "Mon–Wed, Fri–Sat 11 AM–10 PM; Thu, Sun 11 AM–9 PM",
+   "price_level": 2,
+   "description": "Family-friendly Korean restaurant serving crispy Korean fried chicken, including hand-battered wings and drumsticks.",
+   "description_es": "",
+   "photo": "/photos/bonchon-plaza.jpg",
+   "photo_credit": "restaurantji.com",
+   "photo_source": "https://www.restaurantji.com/ca/national-city/bonchon-national-city-e-plaza-blvd-/photos/",
+   "tags": [
+    "asian",
+    "korean",
+    "chicken"
+   ],
+   "craving_ids": [
+    "wings"
+   ],
+   "vibe_tags": [
+    "family",
+    "casual"
+   ],
+   "area": "national-city",
+   "city": "National City",
+   "neighborhood": "",
+   "cuisine": ""
+  }
+ ],
+ "deals": [
+  {
+   "id": "deal-sample-villa-manila",
+   "listing_id": "villa-manila-8th",
+   "title": "lumpia plate $8",
+   "title_es": "Plato de lumpia $8",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: a weekday lumpia plate at a sample price.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: un plato de lumpia entre semana a un precio de muestra.",
+   "starts": "2026-12-28",
+   "ends": "2027-03-31",
+   "active": true,
+   "source": "sample",
+   "price": "$8",
+   "item": "lumpia plate",
+   "item_es": "Plato de lumpia"
+  },
+  {
+   "id": "deal-sample-robertos",
+   "listing_id": "robertos-taco-shop-highland",
+   "title": "two carne asada tacos",
+   "title_es": "Dos tacos de carne asada",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: two tacos at a sample combo price.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: dos tacos a un precio de combo de muestra.",
+   "starts": "2026-12-20",
+   "ends": "2027-02-28",
+   "active": true,
+   "source": "sample",
+   "price": "$6",
+   "item": "two carne asada tacos",
+   "item_es": "Dos tacos de carne asada"
+  },
+  {
+   "id": "deal-sample-robertos-drink",
+   "listing_id": "robertos-taco-shop-highland",
+   "title": "agua fresca with a burrito",
+   "title_es": "Agua fresca con un burrito",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: a drink added to a burrito order.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: una bebida con un burrito.",
+   "starts": "2026-12-28",
+   "ends": "2027-03-15",
+   "active": true,
+   "source": "sample",
+   "price": "$5",
+   "item": "agua fresca with a burrito",
+   "item_es": "Agua fresca con un burrito"
+  },
+  {
+   "id": "deal-sample-guanatos",
+   "listing_id": "guanatos-mexican-and-seafood-18th",
+   "title": "fish taco trio",
+   "title_es": "Trío de tacos de pescado",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: three fish tacos at a sample price.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: tres tacos de pescado a un precio de muestra.",
+   "starts": "2026-12-15",
+   "ends": "2027-03-01",
+   "active": true,
+   "source": "sample",
+   "price": "$9",
+   "item": "fish taco trio",
+   "item_es": "Trío de tacos de pescado"
+  },
+  {
+   "id": "deal-sample-mariscos-capital",
+   "listing_id": "mariscos-la-capital-national-city",
+   "title": "ceviche tostada add-on",
+   "title_es": "Tostada de ceviche extra",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: a second tostada at a sample discount.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: una segunda tostada con descuento de muestra.",
+   "starts": "2026-12-28",
+   "ends": "2027-03-31",
+   "active": true,
+   "source": "sample",
+   "price": "$4",
+   "item": "ceviche tostada add-on",
+   "item_es": "Tostada de ceviche extra"
+  },
+  {
+   "id": "deal-sample-pho-7-cow",
+   "listing_id": "pho-7-cow-highland",
+   "title": "pho and iced coffee",
+   "title_es": "Pho y café helado",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: a noodle bowl with a drink.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: un tazón de fideos con una bebida.",
+   "starts": "2026-12-10",
+   "ends": "2027-04-30",
+   "active": true,
+   "source": "sample",
+   "price": "$11",
+   "item": "pho and iced coffee",
+   "item_es": "Pho y café helado"
+  },
+  {
+   "id": "deal-sample-saki",
+   "listing_id": "saki-sushi-grill-hoover",
+   "title": "two classic rolls",
+   "title_es": "Dos rollos clásicos",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: two rolls at a sample price after 5pm.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: dos rollos a un precio de muestra después de las 5pm.",
+   "starts": "2026-12-18",
+   "ends": "2027-03-31",
+   "active": true,
+   "source": "sample",
+   "price": "$12",
+   "item": "two classic rolls",
+   "item_es": "Dos rollos clásicos"
+  },
+  {
+   "id": "deal-sample-slappys",
+   "listing_id": "slappys-burgers-and-brews-plaza",
+   "title": "burger lunch combo",
+   "title_es": "Combo de hamburguesa al almuerzo",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: burger, fries, and a drink at a sample price.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: hamburguesa, papas y bebida a un precio de muestra.",
+   "starts": "2026-12-15",
+   "ends": "2027-03-31",
+   "active": true,
+   "source": "sample",
+   "price": "$10",
+   "item": "burger lunch combo",
+   "item_es": "Combo de hamburguesa al almuerzo"
+  },
+  {
+   "id": "deal-sample-napoleones",
+   "listing_id": "napoleones-pizza-house-national-city",
+   "title": "family pie night",
+   "title_es": "Noche de pizza familiar",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: a large pizza at a sample weeknight price.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: una pizza grande a un precio de muestra entre semana.",
+   "starts": "2026-12-15",
+   "ends": "2027-04-30",
+   "active": true,
+   "source": "sample",
+   "price": "$18",
+   "item": "family pie night",
+   "item_es": "Noche de pizza familiar"
+  },
+  {
+   "id": "deal-sample-zappy",
+   "listing_id": "zappy-pizza-8th",
+   "title": "wing basket",
+   "title_es": "Canasta de alitas",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: a small wing order at a sample price.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: una orden chica de alitas a un precio de muestra.",
+   "starts": "2026-12-28",
+   "ends": "2027-03-01",
+   "active": true,
+   "source": "sample",
+   "price": "$9",
+   "item": "wing basket",
+   "item_es": "Canasta de alitas"
+  },
+  {
+   "id": "deal-sample-bonchon",
+   "listing_id": "bonchon-plaza",
+   "title": "wings for the table",
+   "title_es": "Alitas para la mesa",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: a shareable wing order at a sample price.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: una orden de alitas para compartir a un precio de muestra.",
+   "starts": "2026-12-28",
+   "ends": "2027-02-28",
+   "active": true,
+   "source": "sample",
+   "price": "$14",
+   "item": "wings for the table",
+   "item_es": "Alitas para la mesa"
+  },
+  {
+   "id": "deal-sample-85c",
+   "listing_id": "85c-bakery-cafe-plaza",
+   "title": "morning pastry and coffee",
+   "title_es": "Pan dulce y café en la mañana",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: a pastry with coffee before 11am.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: un pan con café antes de las 11am.",
+   "starts": "2026-12-15",
+   "ends": "2027-02-28",
+   "active": true,
+   "source": "sample",
+   "price": "$7",
+   "item": "morning pastry and coffee",
+   "item_es": "Pan dulce y café en la mañana"
+  },
+  {
+   "id": "deal-sample-goldilocks",
+   "listing_id": "goldilocks-plaza",
+   "title": "baker's dozen",
+   "title_es": "Docena del panadero",
+   "details": "Sample deal for the demo. Not an offer from the bakery. Example only: an extra piece with a dozen before 9am.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta de la panadería. Solo un ejemplo: una pieza extra con la docena antes de las 9am.",
+   "starts": "2026-12-01",
+   "ends": "2027-03-01",
+   "active": true,
+   "source": "sample",
+   "price": "$12",
+   "item": "baker's dozen",
+   "item_es": "Docena del panadero"
+  },
+  {
+   "id": "deal-sample-aunt-emma",
+   "listing_id": "aunt-emmas-pancakes-national-city",
+   "title": "weekday breakfast plate",
+   "title_es": "Plato de desayuno entre semana",
+   "details": "Sample deal for the demo. Not an offer from the restaurant. Example only: a breakfast plate at a sample price before 10am.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del restaurante. Solo un ejemplo: un plato de desayuno a un precio de muestra antes de las 10am.",
+   "starts": "2026-12-28",
+   "ends": "2027-03-15",
+   "active": true,
+   "source": "sample",
+   "price": "$9",
+   "item": "weekday breakfast plate",
+   "item_es": "Plato de desayuno entre semana"
+  },
+  {
+   "id": "deal-sample-ranchero",
+   "listing_id": "el-ranchero-food-truck-18th",
+   "title": "taco combo drink",
+   "title_es": "Bebida con combo de tacos",
+   "details": "Sample deal for the demo. Not an offer from the truck. Example only: a drink with a combo plate.",
+   "details_es": "Oferta de ejemplo para la demo. No es una oferta del camión. Solo un ejemplo: una bebida con un plato combo.",
+   "starts": "2026-12-20",
+   "ends": "2027-01-31",
+   "active": true,
+   "source": "sample",
+   "price": "$8",
+   "item": "taco combo drink",
+   "item_es": "Bebida con combo de tacos"
+  },
+  {
+   "id": "deal-sample-expired-pho-kha",
+   "listing_id": "pho-kha-hoover",
+   "title": "ended noodle bowl",
+   "title_es": "Tazón de fideos terminado",
+   "details": "Sample deal for the demo. This example is inactive so ended offers stay off the list.",
+   "details_es": "Oferta de ejemplo para la demo. Este ejemplo está inactivo para que las ofertas vencidas no aparezcan.",
+   "starts": "2026-11-01",
+   "ends": "2026-12-20",
+   "active": false,
+   "source": "sample",
+   "price": "$12",
+   "item": "ended noodle bowl",
+   "item_es": "Tazón de fideos terminado"
+  }
+ ],
+ "cravings": [
+  {
+   "id": "tacos",
+   "label_en": "Tacos",
+   "label_es": "Tacos",
+   "icon": "taco"
+  },
+  {
+   "id": "burritos",
+   "label_en": "Burritos",
+   "label_es": "Burritos",
+   "icon": "burrito"
+  },
+  {
+   "id": "burgers",
+   "label_en": "Burgers",
+   "label_es": "Hamburguesas",
+   "icon": "burger"
+  },
+  {
+   "id": "mariscos",
+   "label_en": "Mariscos",
+   "label_es": "Mariscos",
+   "icon": "seafood"
+  },
+  {
+   "id": "pho",
+   "label_en": "Pho",
+   "label_es": "Pho",
+   "icon": "bowl"
+  },
+  {
+   "id": "filipino",
+   "label_en": "Filipino",
+   "label_es": "Filipino",
+   "icon": "plate"
+  },
+  {
+   "id": "pizza",
+   "label_en": "Pizza",
+   "label_es": "Pizza",
+   "icon": "pizza"
+  },
+  {
+   "id": "wings",
+   "label_en": "Wings",
+   "label_es": "Alitas",
+   "icon": "wings"
+  },
+  {
+   "id": "sushi",
+   "label_en": "Sushi",
+   "label_es": "Sushi",
+   "icon": "sushi"
+  },
+  {
+   "id": "breakfast",
+   "label_en": "Breakfast",
+   "label_es": "Desayuno",
+   "icon": "sunrise"
+  },
+  {
+   "id": "coffee-boba",
+   "label_en": "Coffee & boba",
+   "label_es": "Café y boba",
+   "icon": "cup"
+  },
+  {
+   "id": "bakery-desserts",
+   "label_en": "Bakery & desserts",
+   "label_es": "Panadería y postres",
+   "icon": "cake"
+  }
+ ],
+ "phrases": {
+  "entries": [
+   {
+    "id": "craving-tacos",
+    "filter": {
+     "cravingId": "tacos"
+    },
+    "label_en": "Tacos",
+    "label_es": "Tacos",
+    "en": [
+     "taco",
+     "tacos",
+     "taqueria",
+     "birria",
+     "adobada",
+     "carne asada"
+    ],
+    "es": [
+     "taco",
+     "tacos",
+     "taquería",
+     "taqueria",
+     "birria",
+     "adobada"
+    ],
+    "spanglish": [
+     "taco shop",
+     "tacos cerca",
+     "quiero tacos",
+     "tacos please"
+    ]
+   },
+   {
+    "id": "craving-burritos",
+    "filter": {
+     "cravingId": "burritos"
+    },
+    "label_en": "Burritos",
+    "label_es": "Burritos",
+    "en": [
+     "burrito",
+     "burritos",
+     "torta",
+     "tortas"
+    ],
+    "es": [
+     "burrito",
+     "burritos",
+     "torta",
+     "tortas"
+    ],
+    "spanglish": [
+     "burrito cerca",
+     "quiero un burrito"
+    ]
+   },
+   {
+    "id": "craving-burgers",
+    "filter": {
+     "cravingId": "burgers"
+    },
+    "label_en": "Burgers",
+    "label_es": "Hamburguesas",
+    "en": [
+     "burger",
+     "burgers",
+     "hamburger",
+     "cheeseburger"
+    ],
+    "es": [
+     "hamburguesa",
+     "hamburguesas"
+    ],
+    "spanglish": [
+     "burger cerca",
+     "quiero burgers",
+     "hamburguesa please"
+    ]
+   },
+   {
+    "id": "craving-mariscos",
+    "filter": {
+     "cravingId": "mariscos"
+    },
+    "label_en": "Seafood",
+    "label_es": "Mariscos",
+    "en": [
+     "seafood",
+     "sea food",
+     "ceviche",
+     "shrimp",
+     "oyster",
+     "oysters",
+     "crab",
+     "fish taco",
+     "fish tacos"
+    ],
+    "es": [
+     "marisco",
+     "mariscos",
+     "ceviche",
+     "camarón",
+     "camaron",
+     "camarones",
+     "ostión",
+     "ostion",
+     "cangrejo"
+    ],
+    "spanglish": [
+     "seafood cerca",
+     "mariscos please",
+     "quiero seafood",
+     "ceviche cerca"
+    ]
+   },
+   {
+    "id": "craving-pho",
+    "filter": {
+     "cravingId": "pho"
+    },
+    "label_en": "Pho",
+    "label_es": "Pho",
+    "en": [
+     "pho",
+     "noodle soup"
+    ],
+    "es": [
+     "pho",
+     "phở",
+     "sopa de fideos"
+    ],
+    "spanglish": [
+     "pho cerca",
+     "quiero pho"
+    ]
+   },
+   {
+    "id": "craving-filipino",
+    "filter": {
+     "cravingId": "filipino"
+    },
+    "label_en": "Filipino",
+    "label_es": "Filipino",
+    "en": [
+     "filipino",
+     "filipina",
+     "adobo",
+     "sisig",
+     "lumpia",
+     "lechon",
+     "pancit",
+     "halo-halo",
+     "halo halo"
+    ],
+    "es": [
+     "filipino",
+     "filipina",
+     "adobo",
+     "sisig",
+     "lumpia",
+     "lechón",
+     "lechon",
+     "pancit"
+    ],
+    "spanglish": [
+     "filipino food",
+     "comida filipina",
+     "lumpia cerca"
+    ]
+   },
+   {
+    "id": "craving-pizza",
+    "filter": {
+     "cravingId": "pizza"
+    },
+    "label_en": "Pizza",
+    "label_es": "Pizza",
+    "en": [
+     "pizza",
+     "pizzeria"
+    ],
+    "es": [
+     "pizza",
+     "pizzería",
+     "pizzeria"
+    ],
+    "spanglish": [
+     "pizza cerca",
+     "quiero pizza"
+    ]
+   },
+   {
+    "id": "craving-wings",
+    "filter": {
+     "cravingId": "wings"
+    },
+    "label_en": "Wings",
+    "label_es": "Alitas",
+    "en": [
+     "wing",
+     "wings",
+     "fried chicken"
+    ],
+    "es": [
+     "alita",
+     "alitas",
+     "pollo frito"
+    ],
+    "spanglish": [
+     "wings cerca",
+     "alitas please",
+     "quiero wings"
+    ]
+   },
+   {
+    "id": "craving-sushi",
+    "filter": {
+     "cravingId": "sushi"
+    },
+    "label_en": "Sushi",
+    "label_es": "Sushi",
+    "en": [
+     "sushi",
+     "sashimi",
+     "nigiri",
+     "sushi roll",
+     "sushi rolls"
+    ],
+    "es": [
+     "sushi",
+     "sashimi",
+     "nigiri"
+    ],
+    "spanglish": [
+     "sushi cerca",
+     "quiero sushi"
+    ]
+   },
+   {
+    "id": "craving-breakfast",
+    "filter": {
+     "cravingId": "breakfast"
+    },
+    "label_en": "Breakfast",
+    "label_es": "Desayuno",
+    "en": [
+     "breakfast",
+     "brunch",
+     "pancake",
+     "pancakes",
+     "hotcakes"
+    ],
+    "es": [
+     "desayuno",
+     "brunch",
+     "hotcakes",
+     "silog"
+    ],
+    "spanglish": [
+     "breakfast cerca",
+     "desayuno please",
+     "quiero breakfast"
+    ]
+   },
+   {
+    "id": "craving-coffee",
+    "filter": {
+     "cravingId": "coffee-boba"
+    },
+    "label_en": "Coffee & boba",
+    "label_es": "Café y boba",
+    "en": [
+     "coffee",
+     "espresso",
+     "latte",
+     "boba",
+     "milk tea",
+     "bubble tea"
+    ],
+    "es": [
+     "café",
+     "cafe",
+     "espresso",
+     "boba",
+     "té con leche"
+    ],
+    "spanglish": [
+     "coffee cerca",
+     "un cafe",
+     "boba please",
+     "quiero coffee"
+    ]
+   },
+   {
+    "id": "craving-bakery",
+    "filter": {
+     "cravingId": "bakery-desserts"
+    },
+    "label_en": "Bakery & desserts",
+    "label_es": "Panadería y postres",
+    "en": [
+     "bakery",
+     "dessert",
+     "desserts",
+     "sweet",
+     "sweets",
+     "pastry",
+     "pastries",
+     "cake",
+     "ice cream",
+     "pan dulce"
+    ],
+    "es": [
+     "panadería",
+     "panaderia",
+     "postre",
+     "postres",
+     "dulce",
+     "dulces",
+     "pastel",
+     "helado",
+     "pan dulce",
+     "ube"
+    ],
+    "spanglish": [
+     "algo dulce",
+     "something sweet",
+     "dessert cerca",
+     "pan dulce cerca",
+     "quiero dessert"
+    ]
+   },
+   {
+    "id": "price-cheap",
+    "filter": {
+     "priceLevel": 1
+    },
+    "label_en": "$",
+    "label_es": "$",
+    "en": [
+     "cheap",
+     "inexpensive",
+     "budget",
+     "affordable",
+     "easy on the wallet"
+    ],
+    "es": [
+     "barato",
+     "barata",
+     "económico",
+     "economico",
+     "sin gastar"
+    ],
+    "spanglish": [
+     "algo cheap",
+     "cheap cerca",
+     "barato please",
+     "tacos baratos"
+    ]
+   },
+   {
+    "id": "price-mid",
+    "filter": {
+     "priceLevel": 2
+    },
+    "label_en": "$$",
+    "label_es": "$$",
+    "en": [
+     "moderate",
+     "mid-range"
+    ],
+    "es": [
+     "precio medio",
+     "moderado"
+    ],
+    "spanglish": [
+     "algo $$"
+    ]
+   },
+   {
+    "id": "price-treat",
+    "filter": {
+     "priceLevel": 3
+    },
+    "label_en": "$$$",
+    "label_es": "$$$",
+    "en": [
+     "splurge",
+     "nicer spot"
+    ],
+    "es": [
+     "para consentirse",
+     "más especial"
+    ],
+    "spanglish": [
+     "algo nice"
+    ]
+   },
+   {
+    "id": "vibe-family",
+    "filter": {
+     "vibe": "family"
+    },
+    "label_en": "Family",
+    "label_es": "Familiar",
+    "en": [
+     "family",
+     "kids",
+     "kid",
+     "children",
+     "with my kids"
+    ],
+    "es": [
+     "familia",
+     "familiar",
+     "niños",
+     "ninos",
+     "hijos",
+     "con los niños"
+    ],
+    "spanglish": [
+     "with my kids",
+     "con kids",
+     "family cerca",
+     "para kids"
+    ]
+   },
+   {
+    "id": "vibe-quick",
+    "filter": {
+     "vibe": "quick-bite"
+    },
+    "label_en": "Quick bite",
+    "label_es": "Algo rápido",
+    "en": [
+     "quick",
+     "fast",
+     "to go",
+     "quick bite"
+    ],
+    "es": [
+     "rápido",
+     "rapido",
+     "para llevar",
+     "algo rápido"
+    ],
+    "spanglish": [
+     "algo quick",
+     "quick cerca",
+     "to go please"
+    ]
+   },
+   {
+    "id": "vibe-casual",
+    "filter": {
+     "vibe": "casual"
+    },
+    "label_en": "Casual",
+    "label_es": "Casual",
+    "en": [
+     "casual",
+     "relaxed",
+     "informal"
+    ],
+    "es": [
+     "casual",
+     "relajado",
+     "informal"
+    ],
+    "spanglish": [
+     "algo casual"
+    ]
+   },
+   {
+    "id": "vibe-date",
+    "filter": {
+     "vibe": "date-night"
+    },
+    "label_en": "Date night",
+    "label_es": "Cita",
+    "en": [
+     "date night",
+     "romantic"
+    ],
+    "es": [
+     "cita",
+     "romántico",
+     "romantico"
+    ],
+    "spanglish": [
+     "date night cerca"
+    ]
+   },
+   {
+    "id": "open-now",
+    "filter": {
+     "openNow": true
+    },
+    "label_en": "Open now",
+    "label_es": "Abierto ahora",
+    "en": [
+     "open now",
+     "right now",
+     "still open"
+    ],
+    "es": [
+     "abierto ahora",
+     "abierta ahora",
+     "ahora mismo"
+    ],
+    "spanglish": [
+     "open ahorita",
+     "abierto now",
+     "open now please"
+    ]
+   },
+   {
+    "id": "food-truck",
+    "filter": {
+     "foodTruck": true,
+     "cravingId": "food-trucks"
+    },
+    "label_en": "Food trucks",
+    "label_es": "Camiones de comida",
+    "en": [
+     "food truck",
+     "food trucks",
+     "truck",
+     "trucks"
+    ],
+    "es": [
+     "camión",
+     "camion",
+     "camiones",
+     "lonchera",
+     "camión de comida"
+    ],
+    "spanglish": [
+     "food truck cerca",
+     "lonchera cerca",
+     "quiero food truck"
+    ]
+   },
+   {
+    "id": "open-late",
+    "filter": {
+     "openLate": true
+    },
+    "label_en": "Open late",
+    "label_es": "Abierto tarde",
+    "en": [
+     "late night",
+     "late-night",
+     "open late",
+     "late night food"
+    ],
+    "es": [
+     "noche",
+     "tarde en la noche",
+     "abierto tarde",
+     "comida de noche"
+    ],
+    "spanglish": [
+     "late night cerca",
+     "open late please",
+     "algo late night"
+    ]
+   },
+   {
+    "id": "surprise",
+    "filter": {
+     "surprise": true
+    },
+    "label_en": "Surprise me",
+    "label_es": "Sorpréndeme",
+    "en": [
+     "surprise",
+     "surprise me",
+     "anything",
+     "you pick"
+    ],
+    "es": [
+     "sorpréndeme",
+     "sorprendeme",
+     "lo que sea",
+     "cualquier cosa"
+    ],
+    "spanglish": [
+     "surprise me please",
+     "sorprendeme please"
+    ]
+   }
+  ],
+  "ambiguous": [
+   "sweet",
+   "nice",
+   "pie",
+   "roll",
+   "cafe",
+   "open",
+   "truck"
+  ]
+ }
+}

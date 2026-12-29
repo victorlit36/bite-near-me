@@ -1,0 +1,20 @@
+{
+  "name": "bite-near-me",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bite Near Me: an editable food discovery site for San Diego County.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "import": "node scripts/import-places.js",
+    "fetch-osm": "node scripts/fetch-osm-places.js",
+    "review-deals": "node scripts/review-deals.js",
+    "review-community": "node scripts/review-community.js",
+    "review-reports": "node scripts/review-reports.js",
+    "test-alert": "node scripts/test-alert.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

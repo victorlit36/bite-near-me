@@ -1,0 +1,349 @@
+[
+  {
+    "id": "national-city",
+    "name": "National City",
+    "name_es": "National City",
+    "lat": 32.6781,
+    "lng": -117.0992,
+    "cities": [
+      "National City"
+    ],
+    "neighborhoods": [
+      "National City"
+    ]
+  },
+  {
+    "id": "chula-vista",
+    "name": "Chula Vista",
+    "name_es": "Chula Vista",
+    "lat": 32.6401,
+    "lng": -117.0842,
+    "cities": [
+      "Chula Vista"
+    ],
+    "neighborhoods": [
+      "Chula Vista",
+      "Eastlake",
+      "Otay Ranch"
+    ]
+  },
+  {
+    "id": "downtown-san-diego",
+    "name": "Downtown San Diego",
+    "name_es": "Centro de San Diego",
+    "lat": 32.7157,
+    "lng": -117.1611,
+    "cities": [
+      "San Diego"
+    ],
+    "neighborhoods": [
+      "Downtown",
+      "Downtown San Diego",
+      "Gaslamp",
+      "Gaslamp Quarter",
+      "East Village",
+      "Little Italy",
+      "Marina",
+      "Marina District",
+      "Embarcadero",
+      "Core-Columbia",
+      "Cortez Hill",
+      "Harborview",
+      "Columbia"
+    ]
+  },
+  {
+    "id": "san-diego",
+    "name": "San Diego",
+    "name_es": "San Diego",
+    "lat": 32.7157,
+    "lng": -117.1611,
+    "cities": [
+      "San Diego"
+    ],
+    "neighborhoods": []
+  },
+  {
+    "id": "north-park",
+    "name": "North Park",
+    "name_es": "North Park",
+    "lat": 32.748,
+    "lng": -117.13,
+    "cities": [
+      "San Diego"
+    ],
+    "neighborhoods": [
+      "North Park"
+    ]
+  },
+  {
+    "id": "hillcrest",
+    "name": "Hillcrest",
+    "name_es": "Hillcrest",
+    "lat": 32.748,
+    "lng": -117.161,
+    "cities": [
+      "San Diego"
+    ],
+    "neighborhoods": [
+      "Hillcrest"
+    ]
+  },
+  {
+    "id": "mira-mesa",
+    "name": "Mira Mesa",
+    "name_es": "Mira Mesa",
+    "lat": 32.916,
+    "lng": -117.144,
+    "cities": [
+      "San Diego"
+    ],
+    "neighborhoods": [
+      "Mira Mesa"
+    ]
+  },
+  {
+    "id": "convoy",
+    "name": "Convoy District",
+    "name_es": "Distrito Convoy",
+    "lat": 32.823,
+    "lng": -117.156,
+    "cities": [
+      "San Diego"
+    ],
+    "neighborhoods": [
+      "Convoy",
+      "Convoy District",
+      "Kearny Mesa"
+    ]
+  },
+  {
+    "id": "pacific-beach",
+    "name": "Pacific Beach",
+    "name_es": "Pacific Beach",
+    "lat": 32.797,
+    "lng": -117.236,
+    "cities": [
+      "San Diego"
+    ],
+    "neighborhoods": [
+      "Pacific Beach",
+      "Sail Bay",
+      "Crown Point",
+      "North Pacific Beach"
+    ]
+  },
+  {
+    "id": "la-jolla",
+    "name": "La Jolla",
+    "name_es": "La Jolla",
+    "lat": 32.844,
+    "lng": -117.271,
+    "cities": [
+      "San Diego"
+    ],
+    "neighborhoods": [
+      "La Jolla",
+      "La Jolla Shores",
+      "Bird Rock"
+    ]
+  },
+  {
+    "id": "oceanside",
+    "name": "Oceanside",
+    "name_es": "Oceanside",
+    "lat": 33.1959,
+    "lng": -117.3795,
+    "cities": [
+      "Oceanside"
+    ],
+    "neighborhoods": [
+      "Oceanside"
+    ]
+  },
+  {
+    "id": "escondido",
+    "name": "Escondido",
+    "name_es": "Escondido",
+    "lat": 33.1192,
+    "lng": -117.0864,
+    "cities": [
+      "Escondido"
+    ],
+    "neighborhoods": [
+      "Escondido"
+    ]
+  },
+  {
+    "id": "coronado",
+    "name": "Coronado",
+    "name_es": "Coronado",
+    "lat": 32.6859,
+    "lng": -117.1831,
+    "cities": [
+      "Coronado"
+    ],
+    "neighborhoods": [
+      "Coronado"
+    ]
+  },
+  {
+    "id": "imperial-beach",
+    "name": "Imperial Beach",
+    "name_es": "Imperial Beach",
+    "lat": 32.5839,
+    "lng": -117.1131,
+    "cities": [
+      "Imperial Beach"
+    ],
+    "neighborhoods": [
+      "Imperial Beach"
+    ]
+  },
+  {
+    "id": "la-mesa",
+    "name": "La Mesa",
+    "name_es": "La Mesa",
+    "lat": 32.7678,
+    "lng": -117.0231,
+    "cities": [
+      "La Mesa"
+    ],
+    "neighborhoods": [
+      "La Mesa"
+    ]
+  },
+  {
+    "id": "el-cajon",
+    "name": "El Cajon",
+    "name_es": "El Cajón",
+    "lat": 32.7948,
+    "lng": -116.9625,
+    "cities": [
+      "El Cajon"
+    ],
+    "neighborhoods": [
+      "El Cajon"
+    ]
+  },
+  {
+    "id": "santee",
+    "name": "Santee",
+    "name_es": "Santee",
+    "lat": 32.8384,
+    "lng": -116.9739,
+    "cities": [
+      "Santee"
+    ],
+    "neighborhoods": [
+      "Santee"
+    ]
+  },
+  {
+    "id": "poway",
+    "name": "Poway",
+    "name_es": "Poway",
+    "lat": 32.9628,
+    "lng": -117.0359,
+    "cities": [
+      "Poway"
+    ],
+    "neighborhoods": [
+      "Poway"
+    ]
+  },
+  {
+    "id": "del-mar",
+    "name": "Del Mar",
+    "name_es": "Del Mar",
+    "lat": 32.9595,
+    "lng": -117.2653,
+    "cities": [
+      "Del Mar"
+    ],
+    "neighborhoods": [
+      "Del Mar"
+    ]
+  },
+  {
+    "id": "encinitas",
+    "name": "Encinitas",
+    "name_es": "Encinitas",
+    "lat": 33.037,
+    "lng": -117.292,
+    "cities": [
+      "Encinitas"
+    ],
+    "neighborhoods": [
+      "Encinitas",
+      "Leucadia",
+      "Cardiff",
+      "Cardiff-by-the-Sea"
+    ]
+  },
+  {
+    "id": "carlsbad",
+    "name": "Carlsbad",
+    "name_es": "Carlsbad",
+    "lat": 33.1581,
+    "lng": -117.3506,
+    "cities": [
+      "Carlsbad"
+    ],
+    "neighborhoods": [
+      "Carlsbad"
+    ]
+  },
+  {
+    "id": "san-marcos",
+    "name": "San Marcos",
+    "name_es": "San Marcos",
+    "lat": 33.1434,
+    "lng": -117.1661,
+    "cities": [
+      "San Marcos"
+    ],
+    "neighborhoods": [
+      "San Marcos"
+    ]
+  },
+  {
+    "id": "vista",
+    "name": "Vista",
+    "name_es": "Vista",
+    "lat": 33.2,
+    "lng": -117.2425,
+    "cities": [
+      "Vista"
+    ],
+    "neighborhoods": [
+      "Vista"
+    ]
+  },
+  {
+    "id": "spring-valley",
+    "name": "Spring Valley",
+    "name_es": "Spring Valley",
+    "lat": 32.7448,
+    "lng": -116.9989,
+    "cities": [
+      "Spring Valley"
+    ],
+    "neighborhoods": [
+      "Spring Valley"
+    ]
+  },
+  {
+    "id": "lemon-grove",
+    "name": "Lemon Grove",
+    "name_es": "Lemon Grove",
+    "lat": 32.7426,
+    "lng": -117.0314,
+    "cities": [
+      "Lemon Grove"
+    ],
+    "neighborhoods": [
+      "Lemon Grove"
+    ]
+  }
+]

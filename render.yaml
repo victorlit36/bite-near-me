@@ -1,0 +1,20 @@
+# Render Blueprint for Bite Near Me.
+# Free web service only: no paid plans, no disks, no secrets.
+#
+# Render gives the service a PORT. server.js listens on 0.0.0.0 and uses
+# process.env.PORT. The health check path /api/health answers 200.
+#
+# Free plan facts: the service sleeps after 15 minutes without traffic, and
+# there is no lasting disk. Form posts (/join, /deal, /share, reports, contact)
+# are emailed to the team with FormSubmit.co and also written to data/, which
+# resets on each restart or wake. See README.md -> "Put it online for free".
+
+services:
+  - type: web
+    name: bite-near-me
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit

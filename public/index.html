@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!--HEAD_INJECTION-->
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/styles.css?v=20261229g">
+</head>
+<body>
+  <div id="app">
+    <div class="boot" role="status" aria-live="polite">
+      <p>Loading Bite Near Me…</p>
+    </div>
+  </div>
+  <div id="sheet-root"></div>
+  <div id="sr-live" class="sr-only" aria-live="polite"></div>
+  <noscript>
+    <p style="padding:24px;text-align:center">Bite Near Me needs JavaScript to show nearby places and deals.</p>
+  </noscript>
+  <script type="module" src="/app.js?v=20261229l"></script>
+</body>
+</html>
